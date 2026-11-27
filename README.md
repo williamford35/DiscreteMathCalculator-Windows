@@ -11,3 +11,8 @@ DiscreteMathCalculator is an interactive graphical application for exploring dis
 [Download DiscreteMathCalculator for Windows 11 x64](https://github.com/williamford35/DiscreteMathCalculator-Windows/releases/latest)
 
 Extract the entire ZIP archive and launch DiscreteMathCalculator.exe.
+
+## Other Distributions
+
+- [macOS Apple Silicon](https://github.com/williamford35/DiscreteMathCalculator-macOS)
+- [Complete Source Code](https://github.com/williamford35/DiscreteMathCalculator-Source)
